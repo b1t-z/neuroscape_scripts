@@ -2,6 +2,9 @@ import binascii
 import re
 
 words = set()
+# enhanced this dictionary:
+# https://github.com/dolph/dictionary/blob/master/popular.txt
+# with unique words from all neuroscape card titles
 with open("dictionaries/popular.txt", "r") as f:
    words = set(f.read().split())
 
